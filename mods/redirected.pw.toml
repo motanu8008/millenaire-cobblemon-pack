@@ -1,13 +1,13 @@
 name = "Redirected"
-filename = "redirected-neoforge-1.0.0-1.21.1.jar"
+filename = "redirected-2.0.1-1.21.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "2704eeefedf52edc30d68c84e2ee0ccf4eea6da0"
+hash = "cb5647d161f8e9f9d2f4d36f93e556a3bd0a5689"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6148845
+file-id = 10299791
 project-id = 1191845

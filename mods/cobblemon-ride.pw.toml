@@ -1,13 +1,13 @@
 name = "Cobblemon Ride+"
-filename = "cobblemon-ride-plus-neoforge-1.3.jar"
+filename = "cobblemon-ride-plus-neoforge-1.4.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d39848c30f7ff4188d1ada75095e660d4eed67d0"
+hash = "cd77f9f0f119df25c6b8a769fe942333bae1ae99"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9234869
+file-id = 10074404
 project-id = 1712082

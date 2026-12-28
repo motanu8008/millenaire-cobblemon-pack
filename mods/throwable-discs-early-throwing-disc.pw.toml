@@ -1,0 +1,13 @@
+name = "Throwable Discs: Early Throwing Disc"
+filename = "throwablediscs-1.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "30370096589561a40020bc61160c7eb8975c1219"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9703260
+project-id = 1814865

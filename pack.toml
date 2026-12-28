@@ -1,11 +1,11 @@
 name = "MillenaireCobblemon"
-version = "1.1.1"
+version = "1.2.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "813051dadfd070cbc72f3ec95389c7027a6a679019617a2002aa34b980bf6d87"
+hash = "968ea0174b279df846d0ce57b93bb43e616a7df92332aafed3134e99adadda38"
 
 [versions]
 minecraft = "1.21.1"

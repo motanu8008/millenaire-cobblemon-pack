@@ -1,13 +1,13 @@
 name = "Millenaire"
-filename = "millenaire-9.1.0.jar"
+filename = "millenaire-9.1.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "1c6760871495513451fe2f1a3e27e2a49369ac3d"
+hash = "2de1e71289bd35a8397dff019a5363a8721b3e6e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9506548
+file-id = 9632242
 project-id = 270871

@@ -1,13 +1,13 @@
 name = "Cobblemon: Synchro Machine [Morph&Play as a Pokémon]"
-filename = "synchromachine-neoforge-1.8.2.jar"
+filename = "synchromachine-neoforge-1.9.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "ebd3145b8ef684897a82c72b4d56f0d2261f0e72"
+hash = "5a4138b165d388f834af114ddbc2127f24ce028e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9421747
+file-id = 10592163
 project-id = 1507228
